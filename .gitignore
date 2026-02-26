@@ -1,45 +1,34 @@
-# Logs
-logs
+# Root .gitignore for GreenZone
+
+# --- Frontend (node/vite) ---
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+frontend/*.tsbuildinfo
+
+# --- Backend (python) ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.python-version
+Cache/
+
+# --- Project specific ---
+data_room/*
+!data_room/.gitkeep
+
+# --- OS/Editor ---
+.DS_Store
+.vscode/
+.idea/
+*.sw?
+
+# --- Logs ---
 *.log
 npm-debug.log*
 yarn-debug.log*
-yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
-
-# Dependency directories
-node_modules/
-dist/
-dist-ssr/
-*.local
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea/
-.DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
-
-# Vite specific
-.vite/
-
-# TypeScript
-*.tsbuildinfo
-
-# Production build
-dist/
-
-# Env files (sensitive info)
-.env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-.env*.local
-
-# Optional: if you use Vite's default public folder, keep it unless you have reasons
-# public/ (don't ignore)

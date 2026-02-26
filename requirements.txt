@@ -1,0 +1,24 @@
+# Pathway for real-time data processing
+pathway
+
+# Local embeddings
+sentence-transformers
+numpy
+
+# Vector search (CPU version)
+faiss-cpu
+
+# LLM interaction and API
+openai
+python-dotenv
+requests
+fastapi
+uvicorn
+python-multipart
+
+# Document processing
+pypdf
+python-docx
+pandas
+openpyxl
+markdown
