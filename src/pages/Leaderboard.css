@@ -1,0 +1,258 @@
+.leaderboard-page {
+    padding-top: 100px;
+    min-height: 100vh;
+}
+
+.lead-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 5%;
+}
+
+.lead-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.lead-header h1 span {
+    color: var(--primary);
+}
+
+.lead-header p {
+    color: var(--text-muted);
+}
+
+.tab-switcher {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 8px;
+    margin: 0 auto 50px;
+    width: fit-content;
+}
+
+.tab-switcher button {
+    padding: 10px 24px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    color: var(--text-muted);
+    transition: all 0.2s;
+}
+
+.tab-switcher button.active {
+    background: var(--primary);
+    color: white;
+}
+
+.top-three {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 60px;
+    align-items: flex-end;
+}
+
+.podium-card {
+    padding: 40px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.pos-1 {
+    transform: scale(1.1);
+    border-color: #ffd700;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+}
+
+.rank-badge {
+    position: absolute;
+    top: -20px;
+}
+
+.p-avatar {
+    width: 80px;
+    height: 80px;
+    background: var(--secondary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+    border: 3px solid var(--glass-border);
+}
+
+.p-stats {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.p-points {
+    font-weight: 800;
+    color: var(--primary);
+    font-size: 1.2rem;
+}
+
+.p-trees {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.lead-table-wrapper {
+    padding: 20px;
+    overflow-x: auto;
+}
+
+.lead-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.lead-table th {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 15px;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.lead-table td {
+    padding: 15px;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.t-rank {
+    font-weight: 700;
+    color: var(--text-muted);
+}
+
+.t-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 600;
+}
+
+.t-avatar {
+    width: 32px;
+    height: 32px;
+    background: var(--glass);
+    border-radius: 50%;
+    font-size: 0.7rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.t-pts {
+    font-weight: 800;
+    color: var(--primary);
+}
+
+/* Zone Ranking Styles */
+.zone-ranking-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.zone-rank-card {
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.z-rank {
+    font-size: 2rem;
+    font-weight: 900;
+    color: rgba(255, 255, 255, 0.05);
+    position: absolute;
+    right: 10px;
+    top: 5px;
+}
+
+.z-info h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.z-stats {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.z-stat {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.z-status {
+    font-size: 0.7rem;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.z-status.active {
+    background: rgba(16, 185, 129, 0.1);
+    color: #10b981;
+}
+
+.z-status.growing {
+    background: rgba(59, 130, 246, 0.1);
+    color: #3b82f6;
+}
+
+.z-status.critical {
+    background: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+}
+
+.z-status.improving {
+    background: rgba(245, 158, 11, 0.1);
+    color: #f59e0b;
+}
+
+.z-progress-bg {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.z-progress-fill {
+    height: 100%;
+    background: var(--primary);
+}
+
+@media (max-width: 768px) {
+    .top-three {
+        grid-template-columns: 1fr;
+    }
+
+    .pos-1 {
+        transform: none;
+    }
+}
