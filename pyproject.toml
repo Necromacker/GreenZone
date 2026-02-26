@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "desert_segmentation"
+version = "0.1.0"
+description = "Environmental segmentation and documentation analysis for Green Bharat 2026"
+dependencies = [
+    "pathway",
+    "sentence-transformers",
+    "faiss-cpu",
+    "openai",
+    "python-dotenv",
+    "requests",
+    "fastapi",
+    "uvicorn",
+    "python-multipart",
+    "pypdf",
+    "python-docx",
+    "pandas",
+    "openpyxl",
+    "markdown"
+]
